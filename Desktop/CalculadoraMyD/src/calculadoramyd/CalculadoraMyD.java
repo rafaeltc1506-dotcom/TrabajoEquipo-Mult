@@ -8,7 +8,7 @@ public class CalculadoraMyD {
     public static void main(String[] args) {
       Scanner sc = new Scanner (System.in);
       
-      System.out.println("Bienvenido a la calculadora de la mesa 13");
+      System.out.println("Bienvenido a la calculadora de la mesa 13 rf2");
       System.out.println("Ingresa los números: ");
     
     System.out.println("Ingresa un numero");
