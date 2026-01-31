@@ -17,10 +17,10 @@ public class CalculadoraMyD {
         int b= sc.nextInt();
         
      //   Mul multi = new Mul();
-     //   Div divi = new Div();
+        Div divi = new Div();
         
      //   System.out.println("La multiplicacion de "+a+" * "+b+" es: "+multi.calcular(a,b));
-     //   System.out.println("La división de "+a+" / "+b+" es: "+divi.calcular(a,b));
+        System.out.println("La división de "+a+" / "+b+" es: "+divi.calcular(a,b));
     }
     
 }
